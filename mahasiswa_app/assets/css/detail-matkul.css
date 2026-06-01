@@ -1,0 +1,296 @@
+.matkul-header-info {
+    color: #64748b;
+    font-size: 0.95rem;
+    margin-top: 0.25rem;
+}
+
+.tab-menu-container {
+    display: flex;
+    gap: 0.5rem;
+    border-bottom: 2px solid #e2e8f0;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1px;
+}
+
+.tab-menu-link {
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.tab-menu-link.active {
+    color: var(--primary);
+    border-bottom: 3px solid var(--primary);
+}
+
+.tab-menu-link.inactive {
+    color: #64748b;
+    border-bottom: 3px solid transparent;
+}
+
+.tab-menu-link.inactive:hover {
+    color: var(--primary);
+}
+
+.materi-list-container, .tugas-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.materi-item, .tugas-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.mhs-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+.mhs-table thead tr {
+    background: #f1f5f9;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.mhs-table th {
+    padding: 0.75rem 1rem;
+    color: #475569;
+}
+
+.mhs-table tr {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mhs-table td {
+    padding: 0.75rem 1rem;
+}
+
+.evaluasi-badge-belum {
+    color: #ef4444;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.evaluasi-tanggal-kumpul {
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+.evaluasi-strip {
+    color: #94a3b8;
+}
+
+.evaluasi-form-nilai {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.evaluasi-input-nilai {
+    padding: 0.4rem;
+    font-size: 0.9rem;
+    width: 70px;
+    margin: 0;
+    text-align: center;
+}
+
+.evaluasi-input-disabled {
+    padding: 0.4rem;
+    font-size: 0.9rem;
+    width: 70px;
+    margin: 0;
+    text-align: center;
+    background: #f1f5f9;
+    color: #94a3b8;
+}
+
+.alert-sukses-nilai {
+    background: #ecfdf5;
+    color: #065f46;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid #a7f3d0;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.dashboard-header-block {
+    margin-bottom: 2rem;
+}
+
+.stat-card-total {
+    max-width: 320px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-left: 5px solid #00a36c;
+}
+
+.stat-card-icon {
+    font-size: 2rem;
+}
+
+.stat-card-title {
+    font-size: 0.85rem;
+    color: #64748b;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.stat-card-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.section-title-grid {
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.matkul-grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.matkul-card-box {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 180px;
+}
+
+.matkul-card-title {
+    font-size: 1.2rem;
+    color: #1e293b;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    margin-top: 0;
+}
+
+.matkul-card-schedule {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: #475569;
+    margin-bottom: 1.5rem;
+}
+
+.schedule-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.schedule-empty {
+    color: #94a3b8;
+    font-style: italic;
+}
+
+.btn-card-action {
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    margin: 0;
+    padding: 0.75rem;
+}
+
+.grid-empty-notice {
+    grid-column: 1/-1;
+    padding: 2rem;
+    text-align: center;
+    color: #94a3b8;
+}
+
+.btn-kelola-soft {
+    background: #5551ff;
+    color: #ffffff;
+    border: none;
+    padding: 0.65rem 1.2rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s ease;
+}
+
+.btn-kelola-soft:hover {
+    background: #413ec7;
+}
+
+.btn-danger-soft {
+    background: #fee2e2;
+    color: #ef4444;
+    border: 1px solid #fca5a5;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.btn-danger-soft:hover {
+    background: #ef4444;
+    color: #ffffff;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+}
+
+.modal-overlay.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-box {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+    transform: scale(0.9);
+    transition: transform 0.2s ease;
+}
+
+.modal-overlay.show .modal-box {
+    transform: scale(1);
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+}

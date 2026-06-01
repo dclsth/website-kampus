@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg-sidebar: #111c2e; /* Biru gelap pekat portal PENS */
+    --bg-content: #f4f7f9; /* Latar belakang luar abu terang melayang */
+    --primary: #00a36c;    /* Hijau Emerald PENS */
+    --text-menu: #94a3b8;
+    --border: #e2e8f0;
+    --surface: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: var(--bg-content);
+    color: #0f172a;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- SIDEBAR DARK MODE PORTAL --- */
+aside {
+    width: 280px;
+    background: var(--bg-sidebar);
+    padding: 2.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.sidebar-brand {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #ffffff;
+    padding-left: 12px;
+    margin-bottom: 3rem;
+    border-left: 4px solid var(--primary); /* Garis hijau di samping logo */
+    letter-spacing: -0.02em;
+}
+
+aside nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    flex-grow: 1;
+}
+
+aside nav a {
+    display: block;
+    padding: 14px 18px;
+    color: var(--text-menu);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+aside nav a.active {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+aside nav a:hover:not(.active) {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.sidebar-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 1.5rem;
+}
+
+.sidebar-footer a {
+    color: #f87171; /* Warna merah logout */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding-left: 12px;
+    display: block;
+}
+
+.sidebar-footer a:hover {
+    text-decoration: underline;
+}
+
+/* --- RUANG MAIN CONTENT --- */
+.main-content {
+    flex: 1;
+    padding: 3rem;
+    overflow-y: auto;
+}
+
+.main-content h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 2rem;
+    letter-spacing: -0.02em;
+}
+
+.back-link {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    display: inline-block;
+    text-decoration: none;
+}
+.back-link:hover { color: var(--primary); }

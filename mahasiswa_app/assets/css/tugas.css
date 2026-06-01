@@ -1,0 +1,231 @@
+/* ==========================================================================
+   1. LAYOUT GRID & CARD UTAMA TUGAS
+   ========================================================================== */
+.tugas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 1.75rem;
+    margin-top: 1.5rem;
+}
+
+/* Card Utama Tugas */
+.tugas-grid .content-card {
+    background: var(--surface);
+    padding: 2.25rem 2rem;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.02);
+    border-left: 5px solid #f59e0b !important; /* Warna kuning/oranye indikator tugas aktif */
+    transition: all 0.25s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem; /* Jarak antar teks sedikit lebih rapat dan rapi */
+}
+
+.tugas-grid .content-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+/* ==========================================================================
+   2. TYPOGRAPHY & WARNA BARU (Sesuai Request)
+   ========================================================================== */
+/* Nama Mata Kuliah (Dibikin warna gelap arang, tegas, ukuran proporsional) */
+.tugas-matkul {
+    font-size: 0.95rem;
+    color: #475569; /* Slate Gray gelap yang elegan, bukan abu-abu mati */
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+/* Judul Tugas (Dibikin super tebal kental, hitam pekat arang modern) */
+.tugas-judul {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #0f172a; /* Hitam pekat mewah */
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+/* Batas Waktu / Deadline (Warna Merah Coral Pekat agar kontras dan terbaca jelas) */
+.tugas-deadline {
+    font-size: 0.9rem;
+    color: #dc2626; /* Merah tegas penanda batas waktu */
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* ==========================================================================
+   3. TOMBOL DETAIL (Menggantikan Link Ungu di image_421fb4.png)
+   ========================================================================== */
+.btn-detail-tugas {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0.8rem 1.2rem;
+    background: #f1f5f9; /* Abu-abu terang bersih */
+    color: #334155; /* Teks abu gelap */
+    text-decoration: none; /* Menghilangkan garis bawah link */
+    border-radius: 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s ease;
+    margin-top: 0.75rem; /* Memberi jarak aman dari teks batas waktu */
+}
+
+.btn-detail-tugas:hover {
+    background: #e2e8f0;
+    color: #0f172a;
+    border-color: #cbd5e1;
+}
+
+/* ==========================================================================
+   4. BADGE STATUS PENGUMPULAN & ALERT Halaman Detail
+   ========================================================================== */
+.status-submit-badge {
+    padding: 0.75rem 1.2rem;
+    border-radius: 12px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-top: 0.25rem;
+}
+
+.status-submit-badge.sudah-kumpul {
+    background: #e6f6f0;
+    color: #00a36c;
+    border: 1px solid #bbf7d0;
+}
+
+.status-submit-badge.sudah-kumpul span {
+    display: block;
+    font-size: 0.775rem;
+    font-weight: 500;
+    color: #047857;
+    margin-top: 2px;
+}
+
+.status-submit-badge.belum-kumpul {
+    background: #fffbeb;
+    color: #b45309;
+    border: 1px solid #fef3c7;
+}
+
+.status-alert {
+    padding: 1.2rem 1.5rem;
+    border-radius: 14px;
+    margin: 1.5rem 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.status-alert.done { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+.status-alert.empty { background: #fffbeb; color: #92400e; border: 1px solid #fef3c7; }
+
+.detail-box {
+    background: var(--surface);
+    padding: 3rem;
+    border-radius: 24px;
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.01);
+    max-width: 700px;
+}
+
+.upload-box {
+    border: 2px dashed #00a36c;
+    background: #f8fafc;
+    padding: 3rem 2rem;
+    border-radius: 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.upload-box:hover { border-color: #00875a; background: #e6f6f0; }
+
+/* --- TOMBOL KEMBALI MODERN (Pill Link) --- */
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #64748b; /* Warna slate gray */
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+.back-link:hover {
+    color: #0f172a;
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+    transform: translateX(-3px); /* Efek bergeser sedikit ke kiri saat di-hover */
+}
+
+/* --- TOMBOL SUBMIT HIJAU EMERALD PENS (Full-Width Mewah) --- */
+.btn-submit {
+    width: 100%;
+    padding: 1rem 2rem;
+    background: var(--primary); /* Menggunakan warna hijau emerald PENS */
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 14px; /* Sudut melengkung halus senada dengan upload box */
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 12px rgba(0, 163, 108, 0.15);
+    margin-top: 1.25rem; /* Memberi jarak aman dari kotak dashed upload */
+}
+
+.btn-submit:hover {
+    background: #00875a; /* Hijau lebih gelap saat ditekan */
+    box-shadow: 0 6px 20px rgba(0, 163, 108, 0.25);
+    transform: translateY(-1px);
+}
+
+.btn-submit:active {
+    transform: translateY(1px);
+}
+
+/* --- TOMBOL UNDUH BERKAS DIJADIKAN BUTTON EMERALD SOFT --- */
+.btn-download-file {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.6rem 1.2rem;   /* Membuat ukuran tombol lebih pas dan empuk */
+    background: #e6f6f0;      /* Background hijau soft transparan senada badge */
+    color: #00a36c;           /* Warna teks hijau emerald PENS murni */
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+    border-radius: 10px;      /* Sudut lengkungan box disamakan dengan layout utama */
+    border: 1px solid #bbf7d0;
+    transition: all 0.2s ease-in-out;
+    white-space: nowrap;      /* Mencegah teks tombol terlipat ke bawah */
+}
+
+/* Efek saat kursor diarahkan ke tombol unduh */
+.btn-download-file:hover {
+    background: #00a36c;      /* Berubah jadi warna hijau solid penuh */
+    color: #ffffff;           /* Teksnya berganti jadi putih bersih */
+    border-color: #00a36c;
+    box-shadow: 0 4px 12px rgba(0, 163, 108, 0.15);
+    transform: translateY(-1px);
+}
+
+.btn-download-file:active {
+    transform: translateY(1px);
+}

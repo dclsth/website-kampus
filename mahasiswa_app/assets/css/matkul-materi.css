@@ -1,0 +1,256 @@
+/* Layout Pemisah (Form Kiri, Tabel Kanan) */
+.form-grid, .layout-box, .grid-box, .profile-card-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 3rem;
+    background: var(--surface);
+    padding: 3rem;
+    border-radius: 24px;
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.01);
+}
+
+/* Modifikasi Khusus Container Profil */
+.profile-card-container {
+    grid-template-columns: 2fr 1fr; /* Sisi info kiri lebih lebar */
+    gap: 4rem;
+    align-items: start;
+}
+
+@media (max-width: 968px) {
+    .form-grid, .layout-box, .grid-box, .profile-card-container {
+        grid-template-columns: 1fr;
+        padding: 2rem;
+    }
+}
+
+.box, .profile-card, .materi-box {
+    background: transparent;
+    padding: 0;
+    border: none;
+}
+
+h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 1.5rem;
+}
+
+/* Form Input Sesuai Target */
+label {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #0f172a;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.input-item {
+    width: 100%;
+    padding: 0.85rem 1.2rem;
+    font-size: 0.95rem;
+    color: #0f172a;
+    background-color: #f8fafc; /* Latar input abu-abu sangat terang */
+    border: 1px solid var(--border);
+    border-radius: 12px; /* Input melengkung */
+    margin-bottom: 1.5rem;
+    transition: all 0.2s ease;
+}
+
+.input-item:focus {
+    border-color: #cbd5e1;
+    background-color: #ffffff;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(15, 23, 42, 0.04);
+}
+
+select.input-item {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%2364748b' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+    background-position: right 1rem center;
+    background-repeat: no-repeat;
+    background-size: 1.25rem;
+}
+
+/* Tombol Utama Hijau Emerald PENS */
+.btn-go, .btn-submit {
+    padding: 0.85rem 2rem;
+    background: var(--primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-go:hover, .btn-submit:hover {
+    background: #00875a;
+    transform: translateY(-1px);
+}
+
+/* Struktur Tabel Elegan */
+.table-box {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.table-box th {
+    background: #f8fafc;
+    color: #64748b;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 1.2rem 1.5rem;
+    text-align: left;
+}
+
+.table-box td {
+    padding: 1.2rem 1.5rem;
+    color: #334155;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.table-box tr:last-child td { border-bottom: none; }
+
+/* Tombol Aksi di Tabel (Edit & Hapus) */
+.btn-action {
+    display: inline-flex;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+.btn-edit { background: #fffbeb; color: #b45309; margin-right: 5px; }
+.btn-del { background: #fef2f2; color: #ef4444; }
+
+/* --- STRUKTUR MODEL BARIS PROFIL/LIST --- */
+.profile-info-table { display: flex; flex-direction: column; width: 100%; }
+.info-row, .item-list, .item, .list-item, .item-row {
+    display: grid;
+    grid-template-columns: 1.2fr 2fr;
+    padding: 1.25rem 0.5rem;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.95rem;
+    align-items: center;
+}
+.item-list, .item, .list-item, .item-row { display: flex; justify-content: space-between; }
+.info-row:last-child, .item-list:last-child, .item:last-child { border-bottom: none; }
+
+.info-label {
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+}
+.info-value { color: #1e293b; font-weight: 500; }
+.info-value.nrp-highlight { color: var(--primary); font-weight: 700; }
+
+/* Grid Block Kartu Matakuliah */
+.matkul-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+.matkul-grid .content-card { border-left: 4px solid var(--primary) !important; }
+
+/* Sisi Avatar */
+.profile-avatar-zone { display: flex; flex-direction: column; align-items: center; }
+.avatar-frame {
+    width: 200px; height: 200px; background: #e2e8f0; border-radius: 24px;
+    border: 1px dashed var(--primary); display: flex; justify-content: center; align-items: center; margin-bottom: 1.5rem;
+}
+.avatar-frame svg { width: 70%; height: 70%; }
+.status-badge { font-size: 0.85rem; font-weight: 700; color: #64748b; text-transform: uppercase; margin-bottom: 1.25rem; }
+.status-badge span { color: var(--primary); }
+.btn-change-photo { background: #e6f6f0; color: var(--primary); border: none; padding: 12px 32px; border-radius: 12px; font-weight: 600; cursor: pointer; width: 100%; max-width: 180px; }
+
+
+
+/* --- COMPONENT GRID CARD MATA KULIAH --- */
+.matkul-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); /* Mengatur card agar responsif otomatis menyesuaikan layar */
+    gap: 1.75rem;
+    margin-top: 1.5rem;
+    align-items: start;
+}
+
+/* Card Modern Look */
+.matkul-grid .content-card {
+    background: var(--surface);
+    padding: 2.25rem 2rem;
+    border-radius: 20px; /* Sudut melengkung halus */
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.02), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+    border-left: 5px solid var(--primary) !important; /* Garis vertikal hijau PENS tebal di kiri */
+    transition: all 0.25s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* Efek Hover Interaktif saat Card Diarahkan Kursor */
+.matkul-grid .content-card:hover {
+    transform: translateY(-5px); /* Card naik sedikit */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+    border-left-width: 7px !important;
+}
+
+/* Info Kelas (1 D4 IT A) */
+.matkul-info-kelas {
+    font-size: 0.8rem;
+    color: #64748b;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.075em;
+}
+
+/* Nama Mata Kuliah */
+.matkul-nama {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.3;
+}
+
+/* Nama Dosen Pengajar */
+.matkul-dosen {
+    font-size: 0.95rem;
+    color: #64748b;
+    font-weight: 500;
+    margin-top: -0.25rem;
+}
+
+/* Tombol Lihat Materi Solid Hijau PENS */
+.btn-lihat-materi {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.85rem 1.5rem;
+    background: var(--primary);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.2s ease;
+    margin-top: 0.5rem;
+}
+
+.btn-lihat-materi:hover {
+    background: #00875a;
+    box-shadow: 0 8px 15px rgba(0, 163, 108, 0.2);
+}

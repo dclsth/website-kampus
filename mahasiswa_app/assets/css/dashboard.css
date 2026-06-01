@@ -1,0 +1,23 @@
+.content-card {
+    background: var(--surface);
+    padding: 2rem;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.02);
+    border-left: 5px solid var(--primary) !important; /* Semua garis indikator card jadi hijau PENS */
+}
+
+.content-card h4 {
+    font-size: 0.85rem;
+    color: #64748b;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 0.6rem;
+    letter-spacing: 0.05em;
+}
+
+.content-card h3 {
+    font-size: 1.6rem;
+    color: #0f172a;
+    font-weight: 700;
+}
